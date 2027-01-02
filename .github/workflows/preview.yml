@@ -23,7 +23,7 @@ jobs:
         with:
           app_id: ${{ secrets.ECOSPARK_APP_ID }}
           private_key: ${{ secrets.ECOSPARK_APP_PRIVATE_KEY }}
-      - uses: connor-baer/action-sync-branch@main
+      - uses: connor-baer/action-sync-branch@61cf60307607eed355b9860cffa33fff8758672b # main
         with:
           branch: preview
           token: ${{ steps.generate-token.outputs.token }}
